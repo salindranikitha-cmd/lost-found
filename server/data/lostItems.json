@@ -1,0 +1,14 @@
+[
+  {
+    "id": "9c843aaa-5bee-454f-93b1-59124585f031",
+    "title": "wallet",
+    "description": "leather wallet",
+    "category": "wallet",
+    "location": "library",
+    "date": "2026-05-21",
+    "userId": "fcec1131-af36-46ed-859c-f4b4a4a1090b",
+    "image": "1779339138995-wallet.webp",
+    "status": "lost",
+    "createdAt": "2026-05-21T04:52:19.020Z"
+  }
+]
